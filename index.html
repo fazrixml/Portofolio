@@ -1,0 +1,674 @@
+<!DOCTYPE html>
+<html lang="id" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portofolio — Junior Developer | Space Portfolio</title>
+  <meta
+    name="description"
+    content="Portofolio personal Fazri Ruswandi — Junior Developer dengan tema luar angkasa dark mode."
+  />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Deep Space Interactive Canvas -->
+  <canvas id="space-canvas" aria-hidden="true"></canvas>
+
+  <!-- Ambient Cosmic Nebula Layers -->
+  <div class="cosmic-backdrop" aria-hidden="true">
+    <div class="nebula nebula-1"></div>
+    <div class="nebula nebula-2"></div>
+    <div class="nebula nebula-3"></div>
+    <div class="grid-overlay"></div>
+  </div>
+
+  <!-- Floating Top-Center Navbar with Blue Glow -->
+  <header class="navbar-wrapper">
+    <nav class="floating-navbar" aria-label="Navigasi Utama">
+      <a href="#home" class="nav-brand" aria-label="Beranda">
+        <span class="brand-orb"></span>
+        <span class="brand-text">FR<span class="brand-dot">.</span></span>
+      </a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="nav-link active" data-section="home">Beranda</a></li>
+        <li><a href="#about" class="nav-link" data-section="about">About Me</a></li>
+        <li><a href="#experience" class="nav-link" data-section="experience">Pengalaman</a></li>
+        <li><a href="#projects" class="nav-link" data-section="projects">Proyek</a></li>
+        <li><a href="#comments" class="nav-link" data-section="comments">Komentar</a></li>
+        <li><a href="#contact" class="nav-link" data-section="contact">Kontak</a></li>
+      </ul>
+
+      <a href="#contact" class="nav-cta">
+        <span>Hubungi</span>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M5 12h14"></path>
+          <path d="m12 5 7 7-7 7"></path>
+        </svg>
+      </a>
+
+      <button
+        type="button"
+        class="mobile-toggle"
+        id="mobile-toggle"
+        aria-label="Buka menu navigasi"
+        aria-expanded="false"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </nav>
+
+    <!-- Mobile Dropdown Menu -->
+    <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+      <a href="#home" class="mobile-link">Beranda</a>
+      <a href="#about" class="mobile-link">About Me</a>
+      <a href="#experience" class="mobile-link">Pengalaman</a>
+      <a href="#projects" class="mobile-link">Proyek</a>
+      <a href="#comments" class="mobile-link">Komentar</a>
+      <a href="#contact" class="mobile-link">Kontak</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section id="home" class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-badge">
+            <span class="pulse-dot"></span>
+            <span>Open to Work &bull; Orbiting Earth</span>
+          </div>
+
+          <p class="hero-greeting">Halo, saya</p>
+          <h1 class="hero-name">
+            Fazri <span class="text-gradient">Ruswandi</span>
+          </h1>
+
+          <div class="typewriter-line" aria-live="polite">
+            <span class="mono-prefix">&gt;_</span>
+            <span class="static-role">Saya seorang</span>
+            <span class="typewriter-wrapper">
+              <span id="typewriter-text"></span><span class="typewriter-cursor" aria-hidden="true">|</span>
+            </span>
+          </div>
+
+          <p class="hero-description">
+            Membangun antarmuka web modern yang cepat, interaktif, dan penuh karakter.
+            Menggabungkan ketelitian kode dengan estetika futuristik untuk menciptakan
+            pengalaman digital yang tak terlupakan.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              <span>Jelajahi Proyek</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"></path>
+                <path d="m12 5 7 7-7 7"></path>
+              </svg>
+            </a>
+            <a href="#about" class="btn btn-ghost">
+              <span>About Me</span>
+            </a>
+          </div>
+
+          <div class="hero-tech-strip">
+            <span class="strip-label">Tech Orbit:</span>
+            <div class="strip-pills">
+              <span>HTML5</span>
+              <span>CSS3</span>
+              <span>JavaScript</span>
+              <span>React</span>
+              <span>Node.js</span>
+              <span>Tailwind</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Animated Cosmic Orbit Visual -->
+        <div class="hero-visual reveal" aria-hidden="true">
+          <div class="solar-system">
+            <div class="core-glow"></div>
+            <div class="planet-core">
+              <div class="planet-ring"></div>
+              <span class="core-code">&lt;/&gt;</span>
+            </div>
+
+            <div class="orbit orbit-1">
+              <div class="satellite sat-1">JS</div>
+            </div>
+            <div class="orbit orbit-2">
+              <div class="satellite sat-2">UI</div>
+            </div>
+            <div class="orbit orbit-3">
+              <div class="satellite sat-3">API</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-indicator" aria-label="Gulir ke About Me">
+        <span class="scroll-mouse">
+          <span class="scroll-wheel"></span>
+        </span>
+        <span class="scroll-label">Scroll untuk menjelajah</span>
+      </a>
+    </section>
+
+    <!-- ABOUT ME SECTION (Foto Profil, Statistik, Pengalaman) -->
+    <section id="about" class="about-section section-pad">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">01 // PROFIL ASTRONOT</span>
+          <h2 class="section-title">About <span class="text-gradient">Me</span></h2>
+          <p class="section-subtitle">
+            Mengenal lebih dekat profil saya, statistik pencapaian, serta pengalaman saya
+            dalam membangun berbagai produk digital.
+          </p>
+        </div>
+
+        <!-- Foto Profil + Bio + Statistik -->
+        <div class="about-top-grid">
+          <div class="profile-card glass-card reveal">
+            <div class="profile-orbit-frame">
+              <div class="orbit-ring-spin"></div>
+              <div class="orbit-ring-glow"></div>
+              <div class="profile-img-box">
+                <img
+                  src="Me 1.jpeg"
+                  alt="Foto Profil Fazri Ruswandi"
+                  id="profile-image"
+                  loading="lazy"
+                />
+                <div class="profile-fallback" aria-hidden="true">FP</div>
+              </div>
+              <div class="profile-status-chip">
+                <span class="pulse-dot"></span>
+                <span>Junior Developer</span>
+              </div>
+            </div>
+
+            <div class="profile-meta">
+              <h3>Fazri Ruswandi</h3>
+              <p class="profile-location">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+                Indonesia &bull; Bandung Barat
+              </p>
+              <div class="profile-badges">
+                <span class="mini-badge">Clean Code</span>
+                <span class="mini-badge">Responsive UI</span>
+                <span class="mini-badge">Fast Learner</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-details-col">
+            <div class="bio-card glass-card reveal">
+              <div class="card-tag">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <path d="M12 16v-4"></path>
+                  <path d="M12 8h.01"></path>
+                </svg>
+                <span>Tentang Saya</span>
+              </div>
+              <p class="bio-text">
+                Saya adalah seorang <strong>Junior Developer</strong> yang bersemangat menciptakan
+                aplikasi web modern dengan tampilan dark-mode futuristik, animasi halus, serta kode
+                yang terstruktur. Bagi saya, pengembangan web seperti menjelajah antariksa: selalu
+                ada teknologi baru untuk dipelajari dan pengalaman pengguna baru untuk disempurnakan.
+              </p>
+              <p class="bio-text">
+                Saat ini saya berfokus pada ekosistem <strong>JavaScript / TypeScript</strong>,
+                <strong>React</strong>, dan pengembangan backend ringan menggunakan <strong>Node.js</strong>
+                untuk menghadirkan solusi digital yang cepat dan responsif.
+              </p>
+            </div>
+
+            <!-- Statistik -->
+            <div class="stats-grid reveal" aria-label="Statistik Pencapaian">
+              <div class="stat-card glass-card">
+                <div class="stat-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"></path>
+                  </svg>
+                </div>
+                <div class="stat-value">
+                  <span class="counter" data-target="18">0</span><span class="stat-plus">+</span>
+                </div>
+                <div class="stat-label">Proyek Selesai</div>
+              </div>
+
+              <div class="stat-card glass-card">
+                <div class="stat-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <polyline points="12 6 12 12 16 14"></polyline>
+                  </svg>
+                </div>
+                <div class="stat-value">
+                  <span class="counter" data-target="2">0</span><span class="stat-plus">+</span>
+                </div>
+                <div class="stat-label">Tahun Pengalaman</div>
+              </div>
+
+              <div class="stat-card glass-card">
+                <div class="stat-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <polyline points="16 18 22 12 16 6"></polyline>
+                    <polyline points="8 6 2 12 8 18"></polyline>
+                  </svg>
+                </div>
+                <div class="stat-value">
+                  <span class="counter" data-target="14">0</span><span class="stat-plus">+</span>
+                </div>
+                <div class="stat-label">Teknologi Dikuasai</div>
+              </div>
+
+              <div class="stat-card glass-card">
+                <div class="stat-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path>
+                    <path d="M9 18c-4.51 2-5-2-7-2"></path>
+                  </svg>
+                </div>
+                <div class="stat-value">
+                  <span class="counter" data-target="640">0</span><span class="stat-plus">+</span>
+                </div>
+                <div class="stat-label">GitHub Commits</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Pengalaman (di dalam Section About Me) -->
+        <div id="experience" class="experience-panel glass-card reveal">
+          <div class="panel-header">
+            <div class="panel-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect width="20" height="14" x="2" y="7" rx="2" ry="2"></rect>
+                <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+              </svg>
+            </div>
+            <div>
+              <span class="panel-kicker">Mission History</span>
+              <h3>Pengalaman</h3>
+            </div>
+          </div>
+
+          <div class="experience-grid">
+            <article class="timeline-item">
+              <div class="timeline-node"></div>
+              <span class="timeline-date">2026 &mdash; Sekarang</span>
+              <h4>Junior Frontend Developer (Freelance)</h4>
+              <p class="timeline-org">Independen / Klien UMKM &amp; Startup</p>
+              <p class="timeline-desc">
+                Merancang dan membangun landing page serta aplikasi web responsif dengan animasi
+                modern, skor performa Lighthouse &gt;95, dan integrasi REST API.
+              </p>
+              <div class="timeline-tags">
+                <span>React</span>
+                <span>JavaScript</span>
+                <span>CSS Animations</span>
+              </div>
+            </article>
+
+            <article class="timeline-item">
+              <div class="timeline-node"></div>
+              <span class="timeline-date">Jul 2024 &mdash; Des 2025</span>
+              <h4>Frontend Developer Intern</h4>
+              <p class="timeline-org">Freelance</p>
+              <p class="timeline-desc">
+                Berkolaborasi dalam tim Agile untuk mengembangkan dashboard analitik internal,
+                membuat komponen UI reusable, dan menyempurnakan tampilan lintas browser.
+              </p>
+              <div class="timeline-tags">
+                <span>TypeScript</span>
+                <span>Tailwind CSS</span>
+                <span>Git</span>
+              </div>
+            </article>
+
+            <article class="timeline-item">
+              <div class="timeline-node"></div>
+              <span class="timeline-date">2023 &mdash; 2024</span>
+              <h4>Web Division Lead</h4>
+              <p class="timeline-org">Komunitas Pengembang Web</p>
+              <p class="timeline-desc">
+                Memimpin tim kecil dalam membangun portal informasi acara tahunan, sistem
+                pendaftaran peserta berbasis web, serta sesi berbagi materi frontend dasar.
+              </p>
+              <div class="timeline-tags">
+                <span>HTML/CSS</span>
+                <span>Node.js</span>
+                <span>Teamwork</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section id="projects" class="projects-section section-pad">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">02 // MISI TERPILIH</span>
+          <h2 class="section-title">Proyek <span class="text-gradient">Unggulan</span></h2>
+          <p class="section-subtitle">
+            Beberapa eksplorasi dan karya digital yang telah saya bangun dengan fokus pada
+            performa, interaktivitas, dan visual modern.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card glass-card reveal">
+            <div class="project-banner banner-nebula">
+              <div class="banner-grid"></div>
+              <span class="project-year">2026</span>
+              <div class="banner-icon">
+                <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                  <circle cx="12" cy="12" r="4"></circle>
+                  <path d="M12 2v2"></path>
+                  <path d="M12 20v2"></path>
+                  <path d="m4.93 4.93 1.41 1.41"></path>
+                  <path d="m17.66 17.66 1.41 1.41"></path>
+                  <path d="M2 12h2"></path>
+                  <path d="M20 12h2"></path>
+                  <path d="m6.34 17.66-1.41 1.41"></path>
+                  <path d="m19.07 4.93-1.41 1.41"></path>
+                </svg>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3>AstroDash Analytics</h3>
+              <p>
+                Dashboard monitoring real-time dengan visualisasi grafik interaktif, dan filter data cepat untuk metrik produk digital.
+              </p>
+              <div class="project-tags">
+                <span>React</span>
+                <span>Chart.js</span>
+                <span>Tailwind</span>
+              </div>
+              <div class="project-actions">
+                <button type="button" class="btn-link project-detail-btn" data-project="astrodash">
+                  Detail Misi &rarr;
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card glass-card reveal">
+            <div class="project-banner banner-orbit">
+              <div class="banner-grid"></div>
+              <span class="project-year">2025</span>
+              <div class="banner-icon">
+                <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                  <path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"></path>
+                  <path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"></path>
+                  <path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"></path>
+                  <path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"></path>
+                </svg>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3>Nebula Task Planner</h3>
+              <p>
+                Aplikasi manajemen tugas bergaya kanban dengan drag-and-drop halus, penyimpanan
+                lokal otomatis, serta mode fokus Pomodoro terintegrasi.
+              </p>
+              <div class="project-tags">
+                <span>JavaScript</span>
+                <span>LocalStorage</span>
+                <span>CSS Grid</span>
+              </div>
+              <div class="project-actions">
+                <button type="button" class="btn-link project-detail-btn" data-project="nebula-task">
+                  Detail Misi &rarr;
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card glass-card reveal">
+            <div class="project-banner banner-pulse">
+              <div class="banner-grid"></div>
+              <span class="project-year">2024</span>
+              <div class="banner-icon">
+                <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                  <path d="M12 2a10 10 0 1 0 10 10"></path>
+                  <path d="M12 12 20 4"></path>
+                  <path d="M12 6v6h6"></path>
+                </svg>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3>Cosmos Explorer API</h3>
+              <p>
+                Portal eksplorasi astronomi yang menampilkan gambar harian semesta, fase orbit
+                planet, dan pencarian artikel sains secara dinamis.
+              </p>
+              <div class="project-tags">
+                <span>HTML5</span>
+                <span>REST API</span>
+                <span>Canvas</span>
+              </div>
+              <div class="project-actions">
+                <button type="button" class="btn-link project-detail-btn" data-project="cosmos-api">
+                  Detail Misi &rarr;
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMMENTS / GUESTBOOK SECTION -->
+    <section id="comments" class="comments-section section-pad">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">03 // LOG KOMENTAR</span>
+          <h2 class="section-title">Komentar &amp; <span class="text-gradient">Apresiasi</span></h2>
+          <p class="section-subtitle">
+            Tinggalkan pesan, kesan, atau masukan Anda setelah menjelajahi portfolio ini.
+            Komentar tersimpan otomatis di browser Anda.
+          </p>
+        </div>
+
+        <div class="comments-layout">
+          <!-- Form Tambah Komentar -->
+          <form class="comment-form glass-card reveal" id="comment-form">
+            <div class="card-tag">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+              </svg>
+              <span>Tulis Komentar</span>
+            </div>
+
+            <div class="form-group">
+              <label for="comment-name">Nama</label>
+              <input
+                type="text"
+                id="comment-name"
+                name="commentName"
+                maxlength="50"
+                placeholder="Contoh: Raka Aditya"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="comment-role">Peran / Asal <span class="optional-label">(opsional)</span></label>
+              <input
+                type="text"
+                id="comment-role"
+                name="commentRole"
+                maxlength="40"
+                placeholder="Contoh: Frontend Dev / Recruiter"
+              />
+            </div>
+
+            <div class="form-group">
+              <label>Reaksi</label>
+              <div class="reaction-picker" id="reaction-picker" role="radiogroup" aria-label="Pilih reaksi komentar">
+                <button type="button" class="reaction-chip active" data-reaction="🚀 Keren" aria-checked="true" role="radio">
+                  🚀 Keren
+                </button>
+                <button type="button" class="reaction-chip" data-reaction="✨ Inspiratif" aria-checked="false" role="radio">
+                  ✨ Inspiratif
+                </button>
+                <button type="button" class="reaction-chip" data-reaction="💻 Rapi" aria-checked="false" role="radio">
+                  💻 Rapi
+                </button>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="comment-body">Komentar</label>
+              <textarea
+                id="comment-body"
+                name="commentBody"
+                rows="4"
+                maxlength="400"
+                placeholder="Bagikan pendapat atau masukan Anda..."
+                required
+              ></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary full-width">
+              <span>Kirim Komentar</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M5 12h14"></path>
+                <path d="m12 5 7 7-7 7"></path>
+              </svg>
+            </button>
+            <p class="form-feedback" id="comment-feedback" role="status" aria-live="polite"></p>
+          </form>
+
+          <!-- Daftar Komentar -->
+          <div class="comments-feed glass-card reveal">
+            <div class="feed-header">
+              <div class="feed-title-wrap">
+                <h3>Transmisi Masuk</h3>
+                <span class="comment-count-badge" id="comment-count">0 Komentar</span>
+              </div>
+              <div class="feed-sort" role="group" aria-label="Urutkan komentar">
+                <button type="button" class="sort-btn active" data-sort="newest">Terbaru</button>
+                <button type="button" class="sort-btn" data-sort="popular">Populer</button>
+              </div>
+            </div>
+
+            <div class="comments-list" id="comments-list" aria-live="polite"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="contact-section section-pad">
+      <div class="container">
+        <div class="contact-card glass-card reveal">
+          <div class="contact-info">
+            <span class="section-kicker">04 // TRANSMISI SINYAL</span>
+            <h2>Mari Terhubung &amp; <span class="text-gradient">Berkolaborasi</span></h2>
+            <p>
+              Tertarik berdiskusi mengenai proyek web, peluang magang, posisi Junior Developer,
+              atau sekadar bertukar ide teknologi? Kirim sinyal kapan saja!
+            </p>
+
+            <div class="contact-channels">
+              <button type="button" class="copy-email-btn" id="copy-email-btn" data-email="fazzxyz8@gmail.com">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                </svg>
+                <span>fazzxyz8@gmail.com</span>
+                <span class="copy-pill" id="copy-pill">Salin</span>
+              </button>
+
+              <div class="social-links">
+                <a href="https://github.com/fazrixml" target="_blank" rel="noopener noreferrer" class="social-pill" aria-label="GitHub">
+                  GitHub
+                </a>
+                <a href="https://discordapp.com/users/1262657284937617466" target="_blank" rel="noopener noreferrer" class="social-pill" aria-label="LinkedIn">
+                  Discord
+                </a>
+                <a href="https://www.tiktok.com/@fazztzy0_0?is_from_webapp=1&sender_device=pc" target="_blank" rel="noopener noreferrer" class="social-pill" aria-label="Instagram">
+                  tiktok
+                </a>
+                <a href="https://www.instagram.com/xml_fazz?bqrl=MW1kbW9vZ3o5YnJidw==" target="_blank" rel="noopener noreferrer" class="social-pill" aria-label="Instagram">
+                  Instagram
+                </a>
+                <a href="https://wa.me/6282343493776" target="_blank" rel="noopener noreferrer" class="social-pill" aria-label="Instagram">
+                  WhatsApp
+                  </a>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contact-form">
+            <div class="form-group">
+              <label for="sender-name">Nama</label>
+              <input type="text" id="sender-name" name="name" placeholder="Nama lengkap Anda" required />
+            </div>
+            <div class="form-group">
+              <label for="sender-email">Email</label>
+              <input type="email" id="sender-email" name="email" placeholder="nama@email.com" required />
+            </div>
+            <div class="form-group">
+              <label for="sender-message">Pesan</label>
+              <textarea id="sender-message" name="message" rows="4" placeholder="Ceritakan ide atau pesan Anda..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary full-width">
+              <span>Kirim Transmisi</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <line x1="22" y1="2" x2="11" y2="13"></line>
+                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+              </svg>
+            </button>
+            <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="current-year">2026</span> Fazri Ruswandi. Dibangun di orbit dengan HTML, CSS &amp; JavaScript.</p>
+      <a href="#home" class="back-to-top">Kembali ke atas &uarr;</a>
+    </div>
+  </footer>
+
+  <!-- Project Detail Modal -->
+  <div class="modal-backdrop" id="project-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-panel glass-card">
+      <button type="button" class="modal-close" id="modal-close" aria-label="Tutup detail proyek">&times;</button>
+      <span class="section-kicker" id="modal-kicker">MISI PROYEK</span>
+      <h3 id="modal-title">Judul Proyek</h3>
+      <p id="modal-description"></p>
+      <div class="modal-highlights">
+        <h4>Fitur Utama:</h4>
+        <ul id="modal-features"></ul>
+      </div>
+      <div class="project-tags" id="modal-tags"></div>
+    </div>
+  </div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="script.js"></script>
+</body>
+</html>
