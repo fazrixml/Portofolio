@@ -616,7 +616,6 @@ function initComments() {
   loadComments();
 }
 
-
   initSpaceCanvas();
   initTypewriter();
   initNavbar();

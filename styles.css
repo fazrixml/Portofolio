@@ -198,6 +198,7 @@ button {
     rgba(99, 102, 241, 0.45),
     rgba(56, 189, 248, 0.15)
   );
+  mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
   -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
   -webkit-mask-composite: xor;
   mask-composite: exclude;
