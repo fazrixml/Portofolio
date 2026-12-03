@@ -550,10 +550,24 @@ function initComments() {
       likeButton.type = 'button';
       likeButton.textContent = `❤️ ${comment.likes || 0}`;
 
-      likeButton.addEventListener('click', () => {
-        comment.likes = (comment.likes || 0) + 1;
-        renderComments();
-      });
+      
+likeButton.addEventListener('click', async () => {
+  const newLikes = (comment.likes || 0) + 1;
+
+  const { error } = await supabaseClient
+    .from('comments')
+    .update({ likes: newLikes })
+    .eq('id', comment.id);
+
+  if (error) {
+    console.error('Gagal menyimpan like:', error);
+    alert('Like gagal disimpan!');
+    return;
+  }
+
+  comment.likes = newLikes;
+  renderComments();
+});
 
       card.append(header, reaction, body, date, likeButton);
       commentsList.appendChild(card);
